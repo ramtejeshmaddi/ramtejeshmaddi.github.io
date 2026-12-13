@@ -15,7 +15,7 @@ export default function NavBar(props:props){
   let highLightColor = 'rgb(62, 180, 194)'
   let hoverColor = 'white'
   let normalColor = '#ffffffdc'
-  const [navClick, changeNavClick] = useState("None")
+  const [navClick, changeNavClick] = useState("aboutMe")
   const [navHover, changeNavHover] = useState('none')
 
 

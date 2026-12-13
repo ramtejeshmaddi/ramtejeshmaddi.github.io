@@ -1,3 +1,2 @@
-Updated projects section.
-1. Added nav bar for projects: Full-Stack, Mobile, GameDev. To make it easier to navigate.
-2. Added fade-in animation for each tab
+Added more projects and rephrased them. 
+Made the about section to be displayed when the website loads.

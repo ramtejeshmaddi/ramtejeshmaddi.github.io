@@ -106,24 +106,24 @@ function FullStack(){
             <p> Academic Research Publishing Website </p>  
           </div> 
           <ol>
-              <li>• Built a full‑stack academic publishing platform using React Native, Python, and Supabase, enabling students 
-                to upload, search, and manage research papers.</li>
-              <li>• Integrated AI‑powered PDF summarization and text‑to‑speech, reducing reading time and improving 
-              accessibility for users. </li>
-              <li>• Designed reusable UI components and optimized data flows, improving load times and maintainability across 
-              the app.</li> 
-              <li>• Collaborated with a team of six, contributing to feature planning, code reviews, and iterative improvements. 
-              E-Commerce Website, 2024 </li>
-              <li>• Developed a full e‑commerce platform using HTML, CSS, JavaScript, and MySQL enabling businesses to list 
-              products and customers to browse and complete purchases online. </li>
-              <li>• Designed a clean, responsive interface that improved navigation and reduced user friction during checkout. </li>
-              <li>• Structured the backend database to support scalable product listings and efficient data retrieval to support 
-              growing catalog sizes. </li>
+              <li>• Developed a full-stack, cross-platform research hosting application for researchers using React Native and Supabase.</li>
+              <li>• Implemented REST APIs for data retrieval and management.</li>
+              <li>• Integrated AI-powered PDF summarization and text-to-speech features using Python libraries.</li>
+              <li>• Optimized navigation, performance, and UI rendering across devices, making the application better and easier to use.</li>
           </ol>
         </div>
         {/**Project 2 */}
-
-
+        <div className={style.fadeIn}>
+          <div className={`${style.projectHeading} ${style.sectionSubHeading} ${winkyRough.className}`}>
+            <p>E-Commerce Website</p>
+          </div>
+          <p>Tech Stack: HTML, CSS, JavaScript, MySQL</p>
+          <ol>
+            <li>• Built a full-stack e-commerce website using JavaScript, HTML, and MySQL.</li>
+            <li>• Implemented REST APIs for retrieving product listings and checkout information.</li>
+            <li>• Designed application wireframes and responsive user interfaces to improve usability across desktop and mobile devices.</li>
+          </ol>
+        </div>
       </div>
   )
 }
@@ -136,12 +136,11 @@ function MobileApplications() {
         <div className={`${style.projectHeading} ${style.sectionSubHeading} ${winkyRough.className}`}>
           <p>Vocabulo App </p>
         </div>
+        <p>Tech Stack: JavaScript, React Native, Supabase</p>
         <ol>
-          <li>• Built a cross‑platform vocabulary‑learning app using React Native, helping users practice and retain new 
-            words through interactive exercises. </li>
-          <li>• Implemented cloud‑synced storage using Supabase, ensuring user progress is saved and accessible across 
-            devices.</li> 
-          <li>• Improved app responsiveness and reduced load times by optimizing component rendering and API calls.</li> 
+          <li>• Built a vocabulary app for improving language skills through gamification using React Native and Supabase.</li>
+          <li>• Implemented user progress tracking and cloud-synced data management using Supabase.</li>
+          <li>• Debugged and optimized rendering, navigation, and responsiveness across devices.</li>
         </ol>
       </div>
     </div>
@@ -151,6 +150,7 @@ function MobileApplications() {
 function GameDev(){
   return(
     <div className={style.fadeIn}>
+      {/*Project 2*/}
       <div className={`${style.projectHeading} ${style.sectionSubHeading} ${winkyRough.className}`}>
         <p>Horror Visual Novel, Vault GameJam</p>
       </div>
@@ -159,6 +159,17 @@ function GameDev(){
         <li>• Built a web‑based visual novel using Godot and GDScript</li>
         <li>• Implemented dialogue system, branching choices, UI, and scene transitions</li>
         <li>• Coordinated remotely with international contributors to align story and gameplay</li>
+      </ol>
+      {/*Project 2*/}
+      <div className={`${style.projectHeading} ${style.sectionSubHeading} ${winkyRough.className}`}>
+        <p>Accessible Voice-Controlled Game</p>
+      </div>
+      <p>Tech Stack: C#, Unity, Python</p>
+      <ol>
+        <li>• Developed a Unity-based game designed to improve accessibility for users with physical disabilities.</li>
+        <li>• Implemented voice-controlled player movement using C# and Python libraries.</li>
+        <li>• Designed gameplay interactions that reduce reliance on traditional keyboard and mouse inputs.</li>
+        <li>• Tested and optimized input responsiveness to improve accessibility and user experience.</li>
       </ol>
     </div>
   )

@@ -13,7 +13,7 @@ import ContactMe from "./ContactMe";
 
 export default function ResumeContainer() {
   "use client"
-  const [displaySection, setDisplaySection] = useState("")
+  const [displaySection, setDisplaySection] = useState("aboutme")
   return(
     <div className={style.resumeContainer}>
       <NavBar setDisplaySection={setDisplaySection}></NavBar>
