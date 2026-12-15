@@ -1,2 +1,1 @@
-Added more projects and rephrased them. 
-Made the about section to be displayed when the website loads.
+Added github and attached links in contact me section
